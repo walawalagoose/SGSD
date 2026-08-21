@@ -5,7 +5,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
 </p>
 
-This is the official implementation of **Skill-Conditioned Gated Self-Distillation for LLM Reasoning**.
+This is the official implementation of **Skill-Conditioned Gated Self-Distillation for LLM Reasoning**, accepted by **EMNLP 2026 Findings**.
 
 <p align="center">
 <img src="images/sgsd_overview.png" width="95%" alt="SGSD Overview">
@@ -13,6 +13,7 @@ This is the official implementation of **Skill-Conditioned Gated Self-Distillati
 
 ## News
 
+- **[08/21/2026]** Our paper has been accepted by EMNLP 2026 Findings🎉!
 - **[06/05/2026]** The initial code of SGSD has been released.
 - **[05/27/2026]** We released the SGSD paper on [arXiv](https://arxiv.org/abs/2605.28791).
 
